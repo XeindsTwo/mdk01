@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>МДК 05.03 — вопросы к итоговому тестированию</title><style>
+:root{color-scheme:light;--text:#202632;--muted:#667085;--border:#e0e5ec;--bg:#f4f6f9;--accent:#37588d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.58 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:920px;margin:auto;padding:40px 22px 64px}header{margin-bottom:36px}h1{font-size:clamp(25px,4vw,36px);line-height:1.15;font-weight:650;margin:8px 0 12px}
+h2{font-size:20px;font-weight:650;margin:34px 0 12px;line-height:1.35}p{margin:0}.meta{font-size:14px;color:var(--muted)}
+.intro{margin:15px 0;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}nav a{color:var(--accent);text-decoration:none;font-size:14px;background:white;border:1px solid var(--border);padding:5px 10px;border-radius:8px}nav a:hover{text-decoration:underline}
+.question{background:white;border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:10px 0;break-inside:avoid}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted);font-size:13px;margin:0 0 9px}.type{font-size:12px;color:#37588d;background:#edf2fa;padding:3px 8px;border-radius:5px;white-space:nowrap}
+.stem{font-size:16px;font-weight:600;line-height:1.5}.options{list-style:none;padding:0;margin:13px 0 0;display:grid;gap:7px}.options li{display:flex;align-items:baseline;gap:9px;font-size:16px;line-height:1.45}.letter{color:#667085;flex:0 0 22px;font-weight:600}
+pre{background:#f6f8fa;border:1px solid var(--border);border-radius:8px;padding:14px;overflow:auto;font:14px/1.6 Consolas,"Liberation Mono",monospace;margin:14px 0;tab-size:4}
+.blank{border:1px dashed #b5c0d0;border-radius:8px;max-width:340px;color:#667085;font-size:14px;padding:10px 12px;margin-top:14px}
+@media(max-width:500px){main{padding:24px 12px}.question{padding:14px}nav a{font-size:13px}}
+@media print{body{background:white}main{padding:0}nav{display:none}h2{break-after:avoid}.question{border-color:#ccc}pre{white-space:pre-wrap}}
+pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.code .hll { background-color: #ffffcc }
+.code { background: #f0f0f0; }
+.code .c { color: #60A0B0; font-style: italic } /* Comment */
+.code .err { border: 1px solid #F00 } /* Error */
+.code .k { color: #007020; font-weight: bold } /* Keyword */
+.code .o { color: #666 } /* Operator */
+.code .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.code .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.code .cp { color: #007020 } /* Comment.Preproc */
+.code .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.code .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.code .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.code .gd { color: #A00000 } /* Generic.Deleted */
+.code .ge { font-style: italic } /* Generic.Emph */
+.code .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.code .gr { color: #F00 } /* Generic.Error */
+.code .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.code .gi { color: #00A000 } /* Generic.Inserted */
+.code .go { color: #888 } /* Generic.Output */
+.code .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.code .gs { font-weight: bold } /* Generic.Strong */
+.code .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.code .gt { color: #04D } /* Generic.Traceback */
+.code .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.code .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.code .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.code .kp { color: #007020 } /* Keyword.Pseudo */
+.code .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.code .kt { color: #902000 } /* Keyword.Type */
+.code .m { color: #40A070 } /* Literal.Number */
+.code .s { color: #4070A0 } /* Literal.String */
+.code .na { color: #4070A0 } /* Name.Attribute */
+.code .nb { color: #007020 } /* Name.Builtin */
+.code .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.code .no { color: #60ADD5 } /* Name.Constant */
+.code .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.code .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.code .ne { color: #007020 } /* Name.Exception */
+.code .nf { color: #06287E } /* Name.Function */
+.code .nl { color: #002070; font-weight: bold } /* Name.Label */
+.code .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.code .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.code .nv { color: #BB60D5 } /* Name.Variable */
+.code .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.code .w { color: #BBB } /* Text.Whitespace */
+.code .mb { color: #40A070 } /* Literal.Number.Bin */
+.code .mf { color: #40A070 } /* Literal.Number.Float */
+.code .mh { color: #40A070 } /* Literal.Number.Hex */
+.code .mi { color: #40A070 } /* Literal.Number.Integer */
+.code .mo { color: #40A070 } /* Literal.Number.Oct */
+.code .sa { color: #4070A0 } /* Literal.String.Affix */
+.code .sb { color: #4070A0 } /* Literal.String.Backtick */
+.code .sc { color: #4070A0 } /* Literal.String.Char */
+.code .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.code .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.code .s2 { color: #4070A0 } /* Literal.String.Double */
+.code .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.code .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.code .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.code .sx { color: #C65D09 } /* Literal.String.Other */
+.code .sr { color: #235388 } /* Literal.String.Regex */
+.code .s1 { color: #4070A0 } /* Literal.String.Single */
+.code .ss { color: #517918 } /* Literal.String.Symbol */
+.code .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.code .fm { color: #06287E } /* Name.Function.Magic */
+.code .vc { color: #BB60D5 } /* Name.Variable.Class */
+.code .vg { color: #BB60D5 } /* Name.Variable.Global */
+.code .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.code .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.code .il { color: #40A070 } /* Literal.Number.Integer.Long */.code{background:transparent}</style></head><body><main>
+<header><p class="meta">МДК 05.03 · Тестирование информационных систем</p><h1>Вопросы к итоговому тестированию</h1><p class="meta">67 вопросов</p></header>
+<section id="section-1"><h2>Основы и принципы тестирования</h2>
+<article class="question"><div class="top"><span>Вопрос 01</span><span class="type">Один ответ</span></div><p class="stem">Все 30 подготовленных проверок приложения получили статус PASSED. Какой вывод наиболее корректен?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 02</span><span class="type">Один ответ</span></div><p class="stem">В команде аналитик описал требование, но оно допускает два разных толкования. Как QA-инженеру лучше поступить до начала проверок?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 03</span><span class="type">Один ответ</span></div><p class="stem">После каждого изменения функции тестировщик вручную вводит одинаковые данные в консоль и сравнивает результаты. Какой подход уменьшит количество повторяющихся действий?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 04</span><span class="type">Несколько ответов</span></div><p class="stem">Какие действия необходимо выполнить при подготовке тест-кейсов для новой функции, прежде чем начинать её проверку?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 05</span><span class="type">Один ответ</span></div><p class="stem">Тестировщик проверил функцию только на допустимых входных данных. Почему этого недостаточно для проверки её корректной работы?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 06</span><span class="type">Один ответ</span></div><p class="stem">Один и тот же набор проверок долго выполнялся без изменений и перестал обнаруживать новые дефекты. Что целесообразно сделать?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 07</span><span class="type">Один ответ</span></div><p class="stem">Программа работает по реализованным правилам, но пользователю необходим другой результат, согласованный в ТЗ. Какой вывод наиболее корректен?</p>
+
+</article>
+</section>
+<section id="section-2"><h2>Жизненный цикл, виды, уровни и методы тестирования</h2>
+<article class="question"><div class="top"><span>Вопрос 08</span><span class="type">Один ответ</span></div><p class="stem">Как соотносятся жизненный цикл разработки ПО (SDLC), жизненный цикл тестирования (STLC) и жизненный цикл дефекта?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 09</span><span class="type">Один ответ</span></div><p class="stem">После установки новой сборки проверили, запускается ли приложение, работает ли вход и открывается ли главная страница. Как называется такая быстрая проверка основных функций?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 10</span><span class="type">Один ответ</span></div><p class="stem">Исправили расчёт стоимости заказа. Команда повторно проверяет ранее работающие функции корзины, промокодов и доставки, чтобы убедиться, что изменения ничего не нарушили. Какой это вид тестирования?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 11</span><span class="type">Несколько ответов</span></div><p class="stem">Какие проверки относятся к нефункциональному тестированию?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 12</span><span class="type">Один ответ</span></div><p class="stem">Тестировщик вызывает отдельно функцию расчёта оценки, передавая в неё значения баллов. Взаимодействие с другими компонентами не проверяется. Какой это уровень тестирования?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 13</span><span class="type">Один ответ</span></div><p class="stem">Отдельно модуль оплаты и модуль заказов работают правильно, но при успешной оплате заказ остаётся неоплаченным. Какой уровень тестирования в первую очередь помогает выявить такой дефект взаимодействия?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 14</span><span class="type">Несколько ответов</span></div><p class="stem">Каким целям соответствуют модульное, интеграционное, системное и приёмочное тестирование?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 15</span><span class="type">Один ответ</span></div><p class="stem">Тестировщик изучил исходный код функции и специально подобрал данные, чтобы выполнить обе ветви if/else. Какой метод тестирования он применяет?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 16</span><span class="type">Один ответ</span></div><p class="stem">Тестировщик не видит исходный код, но имеет ограниченное представление о внутреннем устройстве приложения и использует эти сведения при выборе проверок. Какой метод подходит лучше всего?</p>
+
+</article>
+</section>
+<section id="section-3"><h2>Требования и их проверка</h2>
+<article class="question"><div class="top"><span>Вопрос 17</span><span class="type">Один ответ</span></div><p class="stem">Как следует формулировать функциональное требование, чтобы однозначно определить ожидаемое поведение программы?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 18</span><span class="type">Один ответ</span></div><p class="stem">Какое требование можно отнести к нефункциональным?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 19</span><span class="type">Один ответ</span></div><p class="stem">В одном документе указано, что регистрация разрешена с 16 лет, а в другом — с 18 лет. Какое свойство качественных требований нарушено в первую очередь?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 20</span><span class="type">Несколько ответов</span></div><p class="stem">Какие признаки позволяют считать требование пригодным для подготовки тест-кейсов?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 21</span><span class="type">Один ответ</span></div><p class="stem">Требование: студент допускается к экзамену при посещаемости не менее 75% и отсутствии долгов. Какие результаты должны дать проверки (75, False), (100, True), (74, False), если второй параметр означает наличие долгов?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 22</span><span class="type">Один ответ</span></div><p class="stem">В проекте нужно зарегистрировать требование о расчёте скидки с четырьмя диапазонами стоимости. Как оформить его в QA-платформе?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 23</span><span class="type">Один ответ</span></div><p class="stem">По требованиям значение 0 допустимо, а функция возвращает ошибку для 0. Что должно определять ожидаемый результат теста?</p>
+
+</article>
+</section>
+<section id="section-4"><h2>Тестовые сценарии и техники тест-дизайна</h2>
+<article class="question"><div class="top"><span>Вопрос 24</span><span class="type">Один ответ</span></div><p class="stem">Поле принимает только целые числа от 10 до 50 включительно. Какой набор охватывает все три класса эквивалентности по диапазону?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 25</span><span class="type">Один ответ</span></div><p class="stem">Допустимая длина имени пользователя — от 3 до 12 символов включительно. Какие длины наиболее полезны для проверки переходов между допустимыми и недопустимыми значениями?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 26</span><span class="type">Один ответ</span></div><p class="stem">По условию регистрация разрешена с 18 лет включительно. Какой одиночный тест лучше всего обнаружит ошибку замены &gt;= на &gt;?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 27</span><span class="type">Несколько ответов</span></div><p class="stem">Принимаются целые числа от 1 до 100 включительно. Какие значения относятся к недопустимым классам эквивалентности по диапазону?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 28</span><span class="type">Несколько ответов</span></div><p class="stem">Для доступа одновременно необходимы возраст от 18 лет и действующий билет. Какие пары данных позволяют проверить ситуацию, когда наличие только одного условия не должно давать доступ?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 29</span><span class="type">Один ответ</span></div><p class="stem">Каким должно быть название тест-кейса, чтобы проверяемая ситуация была понятна?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 30</span><span class="type">Несколько ответов</span></div><p class="stem">Требование: допустимое количество билетов — от 1 до 5 включительно. Как функция обрабатывает значения 0, 1, 5 и 6?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_allowed</span><span class="p">(</span><span class="n">count</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">count</span> <span class="o">&lt;</span> <span class="mi">5</span>
+</pre></div>
+
+
+</article>
+</section>
+<section id="section-5"><h2>Обработка исключений, LBYL, EAFP и документация</h2>
+<article class="question"><div class="top"><span>Вопрос 31</span><span class="type">Один ответ</span></div><p class="stem">Какое исключение возникнет при выполнении следующего кода?</p>
+<div class="code"><pre><span></span><span class="n">number</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="s2">"abc"</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 32</span><span class="type">Короткий ответ</span></div><p class="stem">Введите слово, которое будет выведено в консоль</p>
+<div class="code"><pre><span></span><span class="k">try</span><span class="p">:</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="s2">"hello"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"OK"</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"ERROR"</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 33</span><span class="type">Короткий ответ</span></div><p class="stem">Введите число, которое программа выведет в консоль</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">divide</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span>
+    <span class="k">except</span> <span class="ne">ZeroDivisionError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="o">-</span><span class="mi">1</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">divide</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 34</span><span class="type">Один ответ</span></div><p class="stem">Какой подход обработки потенциальной ошибки применён в коде?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">divide</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">b</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="o">-</span><span class="mi">1</span>
+    <span class="k">return</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 35</span><span class="type">Несколько ответов</span></div><p class="stem">Как функция обрабатывает отрицательное значение и ноль? Какую роль играет raise?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">validate_age</span><span class="p">(</span><span class="n">age</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">age</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Wrong age"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">age</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 36</span><span class="type">Короткий ответ</span></div><p class="stem">Введите число, которое программа выведет в консоль</p>
+<div class="code"><pre><span></span><span class="k">try</span><span class="p">:</span>
+    <span class="n">value</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="s2">"15"</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="n">value</span> <span class="o">=</span> <span class="mi">0</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 37</span><span class="type">Один ответ</span></div><p class="stem">Зачем хранить README.md и другие текстовые материалы в репозитории вместе с кодом, используя подход Docs-as-Code?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 38</span><span class="type">Один ответ</span></div><p class="stem">Разработчик изменил функцию, а тестировщик хочет выяснить, когда появилось изменение и сравнить версии файла. Какое свойство VCS ему поможет?</p>
+
+</article>
+</section>
+<section id="section-6"><h2>Модульное тестирование с assert</h2>
+<article class="question"><div class="top"><span>Вопрос 39</span><span class="type">Короткий ответ</span></div><p class="stem">Введите точный результат вывода в консоль</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_even</span><span class="p">(</span><span class="n">number</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">number</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">is_even</span><span class="p">(</span><span class="mi">12</span><span class="p">))</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 40</span><span class="type">Один ответ</span></div><p class="stem">Как работает инструкция assert в Python?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 41</span><span class="type">Один ответ</span></div><p class="stem">Какая проверка соответствует требованию: функция должна возвращать удвоенное число?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">double</span><span class="p">(</span><span class="n">number</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">number</span> <span class="o">*</span> <span class="mi">2</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 42</span><span class="type">Несколько ответов</span></div><p class="stem">Какие проверки функции сложения выполнятся без AssertionError? Приведите примеры с различными входными данными</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 43</span><span class="type">Один ответ</span></div><p class="stem">Какой результат выполнения программы наиболее точен?</p>
+<div class="code"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"A"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="mi">2</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">5</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"B"</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 44</span><span class="type">Короткий ответ</span></div><p class="stem">Введите последнее слово, которое программа выведет в консоль</p>
+<div class="code"><pre><span></span><span class="k">try</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="mi">5</span> <span class="o">==</span> <span class="mi">6</span>
+<span class="k">except</span> <span class="ne">AssertionError</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"FAILED"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"END"</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 45</span><span class="type">Несколько ответов</span></div><p class="stem">Доставка должна быть бесплатной при сумме от 3000 рублей ИЛИ при наличии премиальной подписки. Какие проверки обнаружат дефект в реализации?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">delivery</span><span class="p">(</span><span class="n">total</span><span class="p">,</span> <span class="n">premium</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">total</span> <span class="o">&gt;=</span> <span class="mi">3000</span> <span class="ow">and</span> <span class="n">premium</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">0</span>
+    <span class="k">return</span> <span class="mi">350</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 46</span><span class="type">Короткий ответ</span></div><p class="stem">Введите число, которое программа выведет в консоль</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">delivery</span><span class="p">(</span><span class="n">total</span><span class="p">,</span> <span class="n">premium</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">total</span> <span class="o">&gt;=</span> <span class="mi">3000</span> <span class="ow">or</span> <span class="n">premium</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">0</span>
+    <span class="k">return</span> <span class="mi">350</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">delivery</span><span class="p">(</span><span class="mi">2999</span><span class="p">,</span> <span class="kc">False</span><span class="p">))</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 47</span><span class="type">Короткий ответ</span></div><p class="stem">Введите число, которое программа выведет в консоль</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">grade</span><span class="p">(</span><span class="n">score</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">85</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">5</span>
+    <span class="k">if</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">70</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">4</span>
+    <span class="k">if</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">50</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">3</span>
+    <span class="k">return</span> <span class="mi">2</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">grade</span><span class="p">(</span><span class="mi">69</span><span class="p">))</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 48</span><span class="type">Один ответ</span></div><p class="stem">Почему модульные тесты часто размещают в отдельном файле test_main.py?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 49</span><span class="type">Один ответ</span></div><p class="stem">Какой будет последовательность вывода двух проверок?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">run_test</span><span class="p">(</span><span class="n">actual</span><span class="p">,</span> <span class="n">expected</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">assert</span> <span class="n">actual</span> <span class="o">==</span> <span class="n">expected</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"PASSED"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">AssertionError</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"FAILED"</span><span class="p">)</span>
+
+<span class="n">run_test</span><span class="p">(</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">run_test</span><span class="p">(</span><span class="mi">3</span> <span class="o">*</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 50</span><span class="type">Несколько ответов</span></div><p class="stem">Как универсальная функция run_test обработает совпадение и несовпадение значений? Будут ли выполнены последующие проверки после ошибки?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">run_test</span><span class="p">(</span><span class="n">actual</span><span class="p">,</span> <span class="n">expected</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">assert</span> <span class="n">actual</span> <span class="o">==</span> <span class="n">expected</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"PASSED"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">AssertionError</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"FAILED"</span><span class="p">)</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 51</span><span class="type">Короткий ответ</span></div><p class="stem">Введите точное значение, которое будет выведено в консоль</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_rent_allowed</span><span class="p">(</span><span class="n">age</span><span class="p">,</span> <span class="n">balance</span><span class="p">,</span> <span class="n">blocked</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">age</span> <span class="o">&gt;=</span> <span class="mi">18</span> <span class="ow">and</span> <span class="n">balance</span> <span class="o">&gt;=</span> <span class="mi">500</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">blocked</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">is_rent_allowed</span><span class="p">(</span><span class="mi">18</span><span class="p">,</span> <span class="mi">500</span><span class="p">,</span> <span class="kc">True</span><span class="p">))</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 52</span><span class="type">Несколько ответов</span></div><p class="stem">По требованиям премиум-пользователь получает 20% скидки независимо от суммы заказа, остальные — 10% при сумме от 1000. Какие проверки обнаружат дефект?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">discount</span><span class="p">(</span><span class="n">total</span><span class="p">,</span> <span class="n">premium</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">total</span> <span class="o">&gt;=</span> <span class="mi">1000</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">10</span>
+    <span class="k">if</span> <span class="n">premium</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">20</span>
+    <span class="k">return</span> <span class="mi">0</span>
+</pre></div>
+
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 53</span><span class="type">Один ответ</span></div><p class="stem">Какой тест наиболее полезен для проверки верхней границы условия: число от 1 до 10 включительно допустимо?</p>
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">is_valid</span><span class="p">(</span><span class="n">number</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">1</span> <span class="o">&lt;=</span> <span class="n">number</span> <span class="o">&lt;</span> <span class="mi">10</span>
+</pre></div>
+
+
+</article>
+</section>
+<section id="section-7"><h2>Тестовая документация и QA-платформа</h2>
+<article class="question"><div class="top"><span>Вопрос 54</span><span class="type">Один ответ</span></div><p class="stem">Команде нужно хранить требования, тест-кейсы, прогоны и их результаты с возможностью связывать записи друг с другом. Какова основная роль TMS (Test Management System) в такой ситуации?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 55</span><span class="type">Несколько ответов</span></div><p class="stem">Какая информация относится к описанию тест-кейса до его выполнения?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 56</span><span class="type">Один ответ</span></div><p class="stem">Зачем связывать тест-кейс с требованием в QA-платформе?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 57</span><span class="type">Один ответ</span></div><p class="stem">Что такое чек-лист и чем он отличается от подробного тест-кейса?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 58</span><span class="type">Один ответ</span></div><p class="stem">По требованиям форма регистрации не должна принимать пустой пароль. Какие действия необходимо указать в шагах тест-кейса для проверки этого требования?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 59</span><span class="type">Один ответ</span></div><p class="stem">Для версии 1.0 выполнили тесты и сохранили результаты. Для версии 1.1 нужно выполнить те же проверки, сохранив предыдущую историю. Как поступить?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 60</span><span class="type">Один ответ</span></div><p class="stem">По требованиям система должна отклонять пустую строку. Во время проверки она вывела предусмотренное требованиями сообщение об ошибке. Нужно ли оформлять баг-репорт по результатам этой проверки?</p>
+
+</article>
+</section>
+<section id="section-8"><h2>Управление дефектами и результаты тестирования</h2>
+<article class="question"><div class="top"><span>Вопрос 61</span><span class="type">Один ответ</span></div><p class="stem">По требованиям заказ стоимостью 3000 рублей должен получить бесплатную доставку. Функция вернула 350. Какие значения нужно указать в баг-репорте?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 62</span><span class="type">Один ответ</span></div><p class="stem">Как сформулировать заголовок баг-репорта, если при сумме заказа ровно 3000 рублей доставка остаётся платной, хотя должна быть бесплатной?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 63</span><span class="type">Несколько ответов</span></div><p class="stem">Какие сведения помогут разработчику воспроизвести зарегистрированный дефект?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 64</span><span class="type">Один ответ</span></div><p class="stem">Как различаются Severity (серьёзность) и Priority (приоритет) дефекта?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 65</span><span class="type">Один ответ</span></div><p class="stem">Разработчик сообщил, что дефект исправлен. Что следует сделать тестировщику перед окончательным закрытием?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 66</span><span class="type">Один ответ</span></div><p class="stem">При повторной проверке дефекта после исправления проблема всё ещё воспроизводится. Какой статус наиболее уместен?</p>
+
+</article>
+<article class="question"><div class="top"><span>Вопрос 67</span><span class="type">Несколько ответов</span></div><p class="stem">По требованиям один билет стоит 100 рублей, а при покупке более пяти билетов стоимость каждого снижается до 80 рублей. Тестировщик вызвал функцию с количеством билетов, равным 5. Какие сведения необходимо указать в баг-репорте по обнаруженному дефекту?</p>
+
+<div class="code"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">calculate_cost</span><span class="p">(</span><span class="n">count</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">count</span> <span class="o">&gt;=</span> <span class="mi">5</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">count</span> <span class="o">*</span> <span class="mi">80</span>
+    <span class="k">return</span> <span class="n">count</span> <span class="o">*</span> <span class="mi">100</span>
+</pre></div>
+</article>
+</section>
+</main></body></html>
